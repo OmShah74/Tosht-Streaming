@@ -1,0 +1,4 @@
+# Ignore specific environment files
+backend/.env
+frontend/.env.local
+backend/data
